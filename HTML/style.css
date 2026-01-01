@@ -1,0 +1,70 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url("wal.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh; 
+}
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(3, 32, 2, 0.26);
+    z-index: -1;
+}
+.box {
+    width: 350px;
+    margin: 100px auto;
+    background:rgb(217, 221, 246);
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-sizing: border-box;
+}
+.dashboard {
+    width: 450px;
+    background-color: rgb(222, 226, 238);
+    border: black 2px solid;
+}
+.student-box {
+    width: 700px;
+    box-sizing: border-box;
+    border: black 2px solid;
+    background-color:rgb(178, 192, 233) ;
+}
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+}
+button {
+    background: #3498db;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background: #2980b9;
+}
+.logout {
+    background: #e74c3c;
+}
+.hidden {
+    display: none;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+th {
+    background: #ecf0f1;
+}
